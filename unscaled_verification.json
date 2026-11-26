@@ -1,0 +1,13 @@
+{
+  "dataset": "davis",
+  "processed_dir": "data/processed/davis",
+  "atom_features_dir": null,
+  "checkpoint": "checkpoints/mgraphdta_best.pt",
+  "best_epoch": 91,
+  "best_validation_mse": 0.23236284946015257,
+  "test_mse": 0.2570410989866089,
+  "test_rmse": 0.506992208013702,
+  "test_ci": 0.8790443213063064,
+  "test_r_m2": 0.6817055954364173,
+  "device": "cuda"
+}

@@ -1,0 +1,18 @@
+{
+    "pdb_id": "2HYY",
+    "drug": "Imatinib",
+    "drug_id": "5291",
+    "target": "ABL1",
+    "protein_sequence_length": 1167,
+    "experimental_kd_nm": 1.1,
+    "experimental_pkd": 8.958607314841775,
+    "predicted_pkd": 6.250825881958008,
+    "predicted_kd_nm": 561.2729573860669,
+    "absolute_pkd_difference": 2.707781432883767,
+    "checkpoint": "checkpoints\\mgraphdta_best.pt",
+    "checkpoint_epoch": 91,
+    "device": "cuda",
+    "atom_feature_dimension": 22,
+    "model_input_sequence_length": 1200,
+    "prediction_status": "completed"
+}
